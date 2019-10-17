@@ -1,1 +1,1 @@
-Welcome to the OxyPlot wiki!
+![](https://oxyplot.github.io/public/images/normal-distributions.png)
