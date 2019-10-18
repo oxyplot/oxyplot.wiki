@@ -6,6 +6,7 @@
 6. Build by tag
 7. Publish packages to NuGet
 8. Merge back to `develop`
+9. Update documentation and web page
 
 <!--
 - https://v8.dev/docs/release-process
