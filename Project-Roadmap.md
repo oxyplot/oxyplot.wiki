@@ -1,13 +1,14 @@
 ## v2.0
 
-- .NET Core 3.0 
+- Support .NET Core 3.0 for Windows Forms and WPF
 - SDK style projects
-- Only WPF, Windows Forms and .NET Core in main repository/release
+- Xamarin, UWP etc. moved to separate repositories to simplify the release process of the core OxyPlot packages
 
 ## v3.0
 
-- Move reporting functionality to separate repo
+- Move reporting functionality to separate repository oxyplot-reporting
 - Move OpenXML and PdfSharp projects to separate repo
+- Move functionality out of OxyPlot core to the oxyplot-contrib repository
 - Minor breaking changes in architecture
 
 ## v4.0
