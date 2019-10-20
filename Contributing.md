@@ -4,7 +4,7 @@ We particularly need help on:
 - Xamarin implementation
 - UWP implementation
 - examples
-- documentation, webpage, wiki
+- documentation, web page, wiki
 
 ## More team members wanted!
 
