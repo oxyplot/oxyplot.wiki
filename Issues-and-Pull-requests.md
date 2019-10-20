@@ -1,4 +1,4 @@
-repository 	|	 PR 	|	 Issues 
+Repository 	|	 PR 	|	 Issues 
 -----------	|	----	|	--------
 docs	|	![](https://img.shields.io/github/issues-pr/oxyplot/docs?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/docs?label=)	|	![](https://img.shields.io/github/issues/oxyplot/docs?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/docs?label=)
 documentation-examples	|	![](https://img.shields.io/github/issues-pr/oxyplot/documentation-examples?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/documentation-examples?label=)	|	![](https://img.shields.io/github/issues/oxyplot/documentation-examples?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/documentation-examples?label=)
