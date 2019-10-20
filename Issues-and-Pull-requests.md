@@ -1,17 +1,18 @@
-repository | PR | Issues |
------------|----|--------|
-oxyplot | ![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot?label=) |![](https://img.shields.io/github/issues/oxyplot/oxyplot?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot?label=)
-oxyplot.github.io | ![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot.github.io?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot.github.io?label=) |![](https://img.shields.io/github/issues/oxyplot/oxyplot.github.io?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot.github.io?label=)
-docs | ![](https://img.shields.io/github/issues-pr/oxyplot/docs?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/docs?label=) |![](https://img.shields.io/github/issues/oxyplot/docs?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/docs?label=)
-documentation-examples | ![](https://img.shields.io/github/issues-pr/oxyplot/documentation-examples?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/documentation-examples?label=) |![](https://img.shields.io/github/issues/oxyplot/documentation-examples?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/documentation-examples?label=)
-oxyplot-sharpdx
-oxyplot-xamarin | ![](https://img.shields.io/github/issues-pr-raw/oxyplot/oxyplot-xamarin?label=)
-oxyplot-gtksharp
-oxyplot-contrib
-oxyplot-avalonia
-oxyplot-windows8
-oxyplot-winphone
-oxyplot-silverlight
-oxyplot-xwt
-oxyplot-fiddle
-icon-generator
+repository 	|	 PR 	|	 Issues 
+-----------	|	----	|	--------
+docs	|	![](https://img.shields.io/github/issues-pr/oxyplot/docs?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/docs?label=)	|	![](https://img.shields.io/github/issues/oxyplot/docs?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/docs?label=)
+documentation-examples	|	![](https://img.shields.io/github/issues-pr/oxyplot/documentation-examples?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/documentation-examples?label=)	|	![](https://img.shields.io/github/issues/oxyplot/documentation-examples?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/documentation-examples?label=)
+icon-generator	|	![](https://img.shields.io/github/issues-pr/oxyplot/icon-generator?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/icon-generator?label=)	|	![](https://img.shields.io/github/issues/oxyplot/icon-generator?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/icon-generator?label=)
+oxyplot	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot?label=)
+oxyplot.github.io	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot.github.io?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot.github.io?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot.github.io?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot.github.io?label=)
+oxyplot-avalonia	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-avalonia?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-avalonia?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-avalonia?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-avalonia?label=)
+oxyplot-contrib	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-contrib?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-contrib?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-contrib?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-contrib?label=)
+oxyplot-fiddle	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-fiddle?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-fiddle?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-fiddle?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-fiddle?label=)
+oxyplot-gtksharp	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-gtksharp?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-gtksharp?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-gtksharp?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-gtksharp?label=)
+oxyplot-sharpdx	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-sharpdx?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-sharpdx?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-sharpdx?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-sharpdx?label=)
+oxyplot-silverlight	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-silverlight?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-silverlight?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-silverlight?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-silverlight?label=)
+oxyplot-windows8	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-windows8?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-windows8?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-windows8?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-windows8?label=)
+oxyplot-windows8	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-windows8?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-windows8?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-windows8?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-windows8?label=)
+oxyplot-winphone	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-winphone?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-winphone?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-winphone?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-winphone?label=)
+oxyplot-xamarin	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-xamarin?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-xamarin?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-xamarin?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-xamarin?label=)
+oxyplot-xwt	|	![](https://img.shields.io/github/issues-pr/oxyplot/oxyplot-xwt?label=) ![](https://img.shields.io/github/issues-pr-closed/oxyplot/oxyplot-xwt?label=)	|	![](https://img.shields.io/github/issues/oxyplot/oxyplot-xwt?label=) ![](https://img.shields.io/github/issues-closed/oxyplot/oxyplot-xwt?label=)
