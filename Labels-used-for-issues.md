@@ -38,6 +38,8 @@
 - `tracker`
 
 ### Platform
+- `ImageSharp`
+- `SkiaSharp`
 - `Universal Windows`
 - `Windows Forms`
 - `WPF`
