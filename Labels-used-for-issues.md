@@ -38,6 +38,7 @@
 - `tracker`
 
 ### Platform
+- `Core Drawing`
 - `ImageSharp`
 - `SkiaSharp`
 - `Universal Windows`
