@@ -5,6 +5,9 @@ The following packages are included in the main release cycle:
 | OxyPlot.Core            | ![](https://img.shields.io/nuget/v/OxyPlot.Core) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Core?label=myget) | 
 | OxyPlot.Core.Drawing    | ![](https://img.shields.io/nuget/v/OxyPlot.Core.Drawing) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Core.Drawing?label=myget) | 
 | OxyPlot.Wpf             | ![](https://img.shields.io/nuget/v/OxyPlot.Wpf) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Wpf?label=myget) | 
+| OxyPlot.ImageSharp      | ![](https://img.shields.io/nuget/v/OxyPlot.ImageSharp) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.ImageSharp?label=myget) | 
+| OxyPlot.SkiaSharp      | ![](https://img.shields.io/nuget/v/OxyPlot.SkiaSharp) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.SkiaSharp?label=myget) | 
+| OxyPlot.SkiaSharp.Wpf   | ![](https://img.shields.io/nuget/v/OxyPlot.SkiaSharp.Wpf) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.SkiaSharp.Wpf?label=myget) | 
 | OxyPlot.WindowsForms    | ![](https://img.shields.io/nuget/v/OxyPlot.WindowsForms) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.WindowsForms?label=myget) | 
 | OxyPlot.OpenXML         | ![](https://img.shields.io/nuget/v/OxyPlot.OpenXML) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.OpenXML?label=myget) | 
 | OxyPlot.Pdf             | ![](https://img.shields.io/nuget/v/OxyPlot.Pdf) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Pdf?label=myget) | 
