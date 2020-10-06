@@ -1,32 +1,32 @@
+<!-- generated with powershell from https://gist.github.com/VisualMelon/ac1c1aa91734e40420295f0dffd3c916 -->
+
 The following packages are included in the main release cycle:
 
-| Package                 | Release | Pre-release |
-|-------------------------|---------|-------------|
-| OxyPlot.Core            | ![](https://img.shields.io/nuget/v/OxyPlot.Core) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Core?label=myget) | 
-| OxyPlot.Core.Drawing    | ![](https://img.shields.io/nuget/v/OxyPlot.Core.Drawing) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Core.Drawing?label=myget) | 
-| OxyPlot.Wpf             | ![](https://img.shields.io/nuget/v/OxyPlot.Wpf) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Wpf?label=myget) | 
-| OxyPlot.ImageSharp      | ![](https://img.shields.io/nuget/v/OxyPlot.ImageSharp) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.ImageSharp?label=myget) | 
-| OxyPlot.SkiaSharp      | ![](https://img.shields.io/nuget/v/OxyPlot.SkiaSharp) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.SkiaSharp?label=myget) | 
-| OxyPlot.SkiaSharp.Wpf   | ![](https://img.shields.io/nuget/v/OxyPlot.SkiaSharp.Wpf) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.SkiaSharp.Wpf?label=myget) | 
-| OxyPlot.WindowsForms    | ![](https://img.shields.io/nuget/v/OxyPlot.WindowsForms) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.WindowsForms?label=myget) | 
-| OxyPlot.OpenXML         | ![](https://img.shields.io/nuget/v/OxyPlot.OpenXML) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.OpenXML?label=myget) | 
-| OxyPlot.Pdf             | ![](https://img.shields.io/nuget/v/OxyPlot.Pdf) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Pdf?label=myget) | 
-| OxyPlot.ExampleLibrary  | ![](https://img.shields.io/nuget/v/OxyPlot.ExampleLibrary) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.ExampleLibrary?label=myget) | 
+Package 	|	 Release 	|	 Pre-release 
+-----------	|	----	|	--------
+| OxyPlot.Core            | [![](https://img.shields.io/nuget/v/OxyPlot.Core)](https://www.nuget.org/packages/OxyPlot.Core) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Core?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Core) | 
+| OxyPlot.Core.Drawing            | [![](https://img.shields.io/nuget/v/OxyPlot.Core.Drawing)](https://www.nuget.org/packages/OxyPlot.Core.Drawing) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Core.Drawing?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Core.Drawing) | 
+| OxyPlot.Wpf            | [![](https://img.shields.io/nuget/v/OxyPlot.Wpf)](https://www.nuget.org/packages/OxyPlot.Wpf) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Wpf?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Wpf) | 
+| OxyPlot.ImageSharp            | [![](https://img.shields.io/nuget/v/OxyPlot.ImageSharp)](https://www.nuget.org/packages/OxyPlot.ImageSharp) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.ImageSharp?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.ImageSharp) | 
+| OxyPlot.SkiaSharp            | [![](https://img.shields.io/nuget/v/OxyPlot.SkiaSharp)](https://www.nuget.org/packages/OxyPlot.SkiaSharp) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.SkiaSharp?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.SkiaSharp) | 
+| OxyPlot.SkiaSharp.Wpf            | [![](https://img.shields.io/nuget/v/OxyPlot.SkiaSharp.Wpf)](https://www.nuget.org/packages/OxyPlot.SkiaSharp.Wpf) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.SkiaSharp.Wpf?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.SkiaSharp.Wpf) | 
+| OxyPlot.WindowsForms            | [![](https://img.shields.io/nuget/v/OxyPlot.WindowsForms)](https://www.nuget.org/packages/OxyPlot.WindowsForms) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.WindowsForms?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.WindowsForms) | 
+| OxyPlot.OpenXML            | [![](https://img.shields.io/nuget/v/OxyPlot.OpenXML)](https://www.nuget.org/packages/OxyPlot.OpenXML) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.OpenXML?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.OpenXML) | 
+| OxyPlot.Pdf            | [![](https://img.shields.io/nuget/v/OxyPlot.Pdf)](https://www.nuget.org/packages/OxyPlot.Pdf) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Pdf?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Pdf) | 
+| OxyPlot.ExampleLibrary            | [![](https://img.shields.io/nuget/v/OxyPlot.ExampleLibrary)](https://www.nuget.org/packages/OxyPlot.ExampleLibrary) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.ExampleLibrary?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.ExampleLibrary) | 
 
 The following packages have separate release cycles:
 
-| Package                 | Release | Pre-release |
-|-------------------------|---------|-------------|
-| OxyPlot.Windows         | ![](https://img.shields.io/nuget/v/OxyPlot.Windows) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Windows?label=myget) | 
-| OxyPlot.GtkSharp        | ![](https://img.shields.io/nuget/v/OxyPlot.GtkSharp) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.GtkSharp?label=myget) | 
-| OxyPlot.GtkSharp3       | ![](https://img.shields.io/nuget/v/OxyPlot.GtkSharp3) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.GtkSharp3?label=myget) | 
-| OxyPlot.Xamarin.Android | ![](https://img.shields.io/nuget/v/OxyPlot.Xamarin.Android) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xamarin.Android?label=myget) | 
-| OxyPlot.Xamarin.iOS     | ![](https://img.shields.io/nuget/v/OxyPlot.Xamarin.iOS) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xamarin.iOS?label=myget) | 
-| OxyPlot.Xamarin.Mac     | ![](https://img.shields.io/nuget/v/OxyPlot.Xamarin.Mac) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xamarin.Mac?label=myget) | 
-| OxyPlot.Xamarin.Forms   | ![](https://img.shields.io/nuget/v/OxyPlot.Xamarin.Forms) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xamarin.Forms?label=myget) | 
-| OxyPlot.Xwt             | ![](https://img.shields.io/nuget/v/OxyPlot.Xwt) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xwt?label=myget) | 
-| OxyPlot.SharpDX.Wpf     | ![](https://img.shields.io/nuget/v/OxyPlot.SharpDX.Wpf) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.SharpDX.Wpf?label=myget) | 
-| OxyPlot.Avalonia        | ![](https://img.shields.io/nuget/v/OxyPlot.Avalonia) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Avalonia?label=myget) | 
-| OxyPlot.Contrib         | ![](https://img.shields.io/nuget/v/OxyPlot.Contrib) | ![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Contrib?label=myget) | 
-
-
+Package 	|	 Release 	|	 Pre-release 
+-----------	|	----	|	--------
+| OxyPlot.Windows            | [![](https://img.shields.io/nuget/v/OxyPlot.Windows)](https://www.nuget.org/packages/OxyPlot.Windows) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Windows?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Windows) | 
+| OxyPlot.GtkSharp            | [![](https://img.shields.io/nuget/v/OxyPlot.GtkSharp)](https://www.nuget.org/packages/OxyPlot.GtkSharp) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.GtkSharp?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.GtkSharp) | 
+| OxyPlot.GtkSharp3            | [![](https://img.shields.io/nuget/v/OxyPlot.GtkSharp3)](https://www.nuget.org/packages/OxyPlot.GtkSharp3) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.GtkSharp3?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.GtkSharp3) | 
+| OxyPlot.Xamarin.Android            | [![](https://img.shields.io/nuget/v/OxyPlot.Xamarin.Android)](https://www.nuget.org/packages/OxyPlot.Xamarin.Android) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xamarin.Android?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Xamarin.Android) | 
+| OxyPlot.Xamarin.iOS            | [![](https://img.shields.io/nuget/v/OxyPlot.Xamarin.iOS)](https://www.nuget.org/packages/OxyPlot.Xamarin.iOS) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xamarin.iOS?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Xamarin.iOS) | 
+| OxyPlot.Xamarin.Mac            | [![](https://img.shields.io/nuget/v/OxyPlot.Xamarin.Mac)](https://www.nuget.org/packages/OxyPlot.Xamarin.Mac) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xamarin.Mac?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Xamarin.Mac) | 
+| OxyPlot.Xamarin.Forms            | [![](https://img.shields.io/nuget/v/OxyPlot.Xamarin.Forms)](https://www.nuget.org/packages/OxyPlot.Xamarin.Forms) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xamarin.Forms?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Xamarin.Forms) | 
+| OxyPlot.Xwt            | [![](https://img.shields.io/nuget/v/OxyPlot.Xwt)](https://www.nuget.org/packages/OxyPlot.Xwt) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Xwt?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Xwt) | 
+| OxyPlot.SharpDX.Wpf            | [![](https://img.shields.io/nuget/v/OxyPlot.SharpDX.Wpf)](https://www.nuget.org/packages/OxyPlot.SharpDX.Wpf) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.SharpDX.Wpf?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.SharpDX.Wpf) | 
+| OxyPlot.Avalonia            | [![](https://img.shields.io/nuget/v/OxyPlot.Avalonia)](https://www.nuget.org/packages/OxyPlot.Avalonia) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Avalonia?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Avalonia) | 
+| OxyPlot.Contrib            | [![](https://img.shields.io/nuget/v/OxyPlot.Contrib)](https://www.nuget.org/packages/OxyPlot.Contrib) | [![](https://img.shields.io/myget/oxyplot/vpre/OxyPlot.Contrib?label=myget)](https://www.myget.org/feed/oxyplot/package/nuget/OxyPlot.Contrib) | 
