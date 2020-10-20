@@ -5,8 +5,9 @@
 5. Merge to `master` and add a tag `v#.#.#`
 6. Build by tag
 7. Publish packages to NuGet
-8. Merge back to `develop`
-9. Update documentation and web page
+8. Merge to `develop`
+9. Create a release on https://github.com/oxyplot/oxyplot/releases
+10. Update the documentation and web page
 
 <!--
 - https://v8.dev/docs/release-process
